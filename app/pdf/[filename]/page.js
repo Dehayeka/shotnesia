@@ -15,6 +15,7 @@ const driveLinks = {
   'Googledrive-Edra.pdf': 'https://drive.google.com/drive/folders/1q5bqubgQapOqzwrjAt6xL3bGVNWaYSlo?usp=sharing',
   'Googledrive-eng.pdf': 'https://drive.google.com/drive/folders/1Iqs8xcTY1eUbTJnUDQuNN1uNZe4-01Ju?usp=sharing',
   'Googledrive-ilkom.pdf': 'https://drive.google.com/drive/folders/1CH-VbyegFNx0n6qu8NIgIjNSrfjtcZAg?usp=sharing',
+  'Googledrive-kiki.pdf': 'https://drive.google.com/drive/folders/1pfwaGSxbs95DSoeMKV6yl7njJjPTXB3q?usp=sharing',
 
   // Format: 'NamaFile.pdf': 'Link Google Drive',
 };
