@@ -19,6 +19,7 @@ const driveLinks = {
   'Googledrive-mirnawati.pdf': 'https://drive.google.com/drive/u/0/folders/1WgWJ4jD0uklTjAC3WJk3teKOkKrLzkrb',
   'Googledrive-2911.pdf': 'https://drive.google.com/drive/folders/13y8fvRYhzFZUfoa-PVJ6u3_xrPpXezC8?usp=drive_link',
   'Googledrive-kiki-Ilkom.pdf': 'https://drive.google.com/drive/folders/1qksyGUAMyN5y__eyfPtCqNRQwcjzVGpb?usp=sharing',
+  'Googledrive-Dita_09.pdf': 'https://drive.google.com/drive/folders/1uh141snsC4bNW5C9PF6iWiDnz_UVwZDM?usp=sharing',
   // Format: 'NamaFile.pdf': 'Link Google Drive',
 };
 
